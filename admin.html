@@ -386,22 +386,27 @@ let ALL_REZULTATAI = [];
 async function loadRezultatai() {
   const list = document.getElementById("rezultatai-list");
   list.innerHTML = `<p class="empty-state">Kraunama…</p>`;
-  try {
-    const perKlase = await Promise.all(KLASES.map(k => fetchKlasesRezultatai(k)));
-    ALL_REZULTATAI = perKlase.flat();
+  const settled = await Promise.allSettled(KLASES.map(k => fetchKlasesRezultatai(k)));
+  const failed = [];
+  const perKlase = settled.map((r, i) => {
+    if (r.status === "fulfilled") return r.value;
+    failed.push(KLASES[i].toUpperCase());
+    return [];
+  });
+  ALL_REZULTATAI = perKlase.flat();
 
-    const dataSel = document.getElementById("r-data");
-    const darbasSel = document.getElementById("r-darbas");
-    const datos = [...new Set(ALL_REZULTATAI.map(r => r.data))].sort().reverse();
-    const darbai = [...new Set(ALL_REZULTATAI.map(r => r.darbas))].sort();
-    dataSel.innerHTML = `<option value="">Visos datos</option>` +
-      datos.map(d => `<option value="${d}">${fmtDataLt(d)}</option>`).join("");
-    darbasSel.innerHTML = `<option value="">Visi darbai</option>` +
-      darbai.map(d => `<option value="${d}">${d}</option>`).join("");
+  const dataSel = document.getElementById("r-data");
+  const darbasSel = document.getElementById("r-darbas");
+  const datos = [...new Set(ALL_REZULTATAI.map(r => r.data))].sort().reverse();
+  const darbai = [...new Set(ALL_REZULTATAI.map(r => r.darbas))].sort();
+  dataSel.innerHTML = `<option value="">Visos datos</option>` +
+    datos.map(d => `<option value="${d}">${fmtDataLt(d)}</option>`).join("");
+  darbasSel.innerHTML = `<option value="">Visi darbai</option>` +
+    darbai.map(d => `<option value="${d}">${d}</option>`).join("");
 
-    renderRezultatai();
-  } catch (e) {
-    list.innerHTML = `<p class="empty-state">${e.message}</p>`;
+  renderRezultatai();
+  if (failed.length) {
+    showToast(`Nepavyko gauti: ${failed.join(", ")} — pabandyk atnaujinti vėliau`, true);
   }
 }
 
