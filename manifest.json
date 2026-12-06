@@ -1364,7 +1364,7 @@
       "id": "4b92a9f9-3718-4ae4-b723-395950a2f8f3",
       "tipas": "isivertinimas",
       "klase": "8b",
-      "savaite": "2026-11-30",
+      "savaite": "2026-12-07",
       "pavadinimas": "🎄 Advento kalendorius: 24 užduotys (laipsniai, šaknys, lygtys, nelygybės, reiškiniai)",
       "url": "https://violetara-png.github.io/matematika/08-klase/advento-kalendorius/",
       "busena": "paskelbta",
@@ -1464,7 +1464,7 @@
       "id": "247b791d-dd7a-492a-a42b-e8037b57c273",
       "tipas": "isivertinimas",
       "klase": "8b",
-      "savaite": "2026-11-30",
+      "savaite": "2026-12-07",
       "pavadinimas": "4.4 Dvinario kėlimas kvadratu — įsivertinimo testas (I variantas, 20 užd.)",
       "url": "https://violetara-png.github.io/matematika/08-klase/04-reiskiniai/konspektai/4-4-dvinario-kelimas-kvadratu-isivertinimo-testas-i-variantas.html",
       "busena": "paskelbta",
@@ -1474,7 +1474,7 @@
       "id": "116c8ee8-6775-4e5d-b75b-7fc83bcffbb5",
       "tipas": "isivertinimas",
       "klase": "8b",
-      "savaite": "2026-11-30",
+      "savaite": "2026-12-07",
       "pavadinimas": "4.4 Dvinario kėlimas kvadratu — įsivertinimo testas (II variantas, 20 užd.)",
       "url": "https://violetara-png.github.io/matematika/08-klase/04-reiskiniai/konspektai/4-4-dvinario-kelimas-kvadratu-isivertinimo-testas-ii-variantas.html",
       "busena": "paskelbta",
@@ -1569,6 +1569,16 @@
       "url": "https://violetara-png.github.io/matematika/08-klase/04-reiskiniai/treniruoklis/4-5-dvieju-nariu-sumos-ir-skirtumo-sandauga-grupemis.html",
       "busena": "paskelbta",
       "sukurta": "2026-12-06T07:41:06.810Z"
+    },
+    {
+      "id": "ed58b360-92a0-456a-afe2-f16c67590dc8",
+      "tipas": "treniruoklis",
+      "klase": "8b",
+      "savaite": "2026-12-07",
+      "pavadinimas": "4.4 Dvinario kėlimas kvadratu — treniruoklis (grupėmis)",
+      "url": "https://violetara-png.github.io/matematika/08-klase/04-reiskiniai/treniruoklis/4-4-dvinario-kelimas-kvadratu-grupemis.html",
+      "busena": "paskelbta",
+      "sukurta": "2026-12-06T07:52:11.000Z"
     }
   ]
 }
